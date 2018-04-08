@@ -1,6 +1,6 @@
 # Primeiros passos com persistência
 
-Até agora criamos nosso projeto starttm, que possui a aplicação atleta. Aprendemos como o Django estrutura o projeto e aplicações, inclusive aprendemos a criar páginas dinâmicas através de variáveis de templates, exibindo os dados de atleta a partir de seus IDs. O problema é que estes atleta estão fixos em nossa função de view. Imagine adicionar um if para cada pessoa cadastrado em nosso sistema? Se tivéssemos um milhão de atleta? Numa aplicação típica eles viriam de um banco de dados.
+Até agora criamos nosso projeto startTm, que possui a aplicação atleta. Aprendemos como o Django estrutura o projeto e aplicações, inclusive aprendemos a criar páginas dinâmicas através de variáveis de templates, exibindo os dados de atleta a partir de seus IDs. O problema é que estes atleta estão fixos em nossa função de view. Imagine adicionar um if para cada pessoa cadastrado em nosso sistema? Se tivéssemos um milhão de atleta? Numa aplicação típica eles viriam de um banco de dados.
 
 Paradigma Orientado a Objetos x Relacional
 Como se não bastasse já termos que conhecer Python e Django, precisaremos ainda conhecer a sintaxe SQL (Structured Query Language) utilizada por banco de dados relacionais para criar tabelas e consultas, inclusive precisamos aprender como nossa aplicação se comunicará com o banco. Resumindo: precisamos trabalhar com dois paradigmas diferentes: o do mundo orientado a objetos e o do mundo relacional.
@@ -11,7 +11,7 @@ A vida do desenvolvedor idealmente seria menos complicada se pudéssemos nos pre
 
 Vamos abrir o arquivo starttm/atleta/models.py e refletir um pouco sobre sua estrutura:
 
-` starttm/atleta/models.py`
+` startTm/atleta/models.py`
 
 `from django.db import models`
 
@@ -36,9 +36,9 @@ Nosso modelo pessoa possui quatro atributos: nome, email, telefone e nome_empres
 
 5) Como nos conectaremos no banco de dados?
 
-A boa notícia é que o Django já tem uma resposta convencionada para todas essas perguntas. Para termos acesso a elas, precisamos fazer com que nosso modelo pessoa herde de models.Model, do módulo django.db. Vamos alterar nosso arquivo starttm/atleta/models.py:
+A boa notícia é que o Django já tem uma resposta convencionada para todas essas perguntas. Para termos acesso a elas, precisamos fazer com que nosso modelo pessoa herde de models.Model, do módulo django.db. Vamos alterar nosso arquivo startTm/atleta/models.py:
 
-`starttm/atleta/models.py`
+`startTm/atleta/models.py`
 
 `from django.db import models`
 
@@ -51,14 +51,14 @@ A boa notícia é que o Django já tem uma resposta convencionada para todas ess
 
 Ganhamos um bônus ao herdamos de models.Model: não precisamos do construtor __init__. Vamos removê-lo:
 
-` starttm/atleta/models.py`
+` startTm/atleta/models.py`
 
 `from django.db import models`
 
 `class pessoa(models.Model):`
 _Mas espere um pouco, onde ficam nossos atributos? Vamos declará-los diretamente no modelo:_
 
-` starttm/atleta/models.py`
+` startTm/atleta/models.py`
 
 `from django.db import models`
 
@@ -73,7 +73,7 @@ Bem mais enxuto e por incrível que pareça já respondemos à algumas das pergu
 
 Por convenção, o Django criará uma tabela em nosso banco de dados que possui o mesmo nome do modelo, em nosso caso, pessoa. Além disso, para cada atributo do nosso modelo ele criará uma coluna de mesmo nome na tabela. E tudo isso sem um código SQL! Mas e os tipos dos campos? Sabemos que no mundo relacional colunas possuem tipos e tamanhos, qual convenção o Django utilizará? Bem, aqui é um caso em que o desenvolvedor precisa intervir e dar uma pista para Django de como esses atributos devem ser criados, tudo através do objeto models.
 
- starttm/atleta/models.py
+ startTm/atleta/models.py
 
 from django.db import models
 
@@ -87,7 +87,7 @@ Bom, nosso atributo nome será um campo caracter no banco de dados com tamanho 2
 
 Agora, podemos fazer a mesma coisa para os demais atributos:
 
- `starttm/atleta/models.py`
+ `startTm/atleta/models.py`
 
 `from django.db import models`
 
@@ -122,7 +122,7 @@ Agora, com o esquema do banco criado, podemos aplicá-lo em nosso banco starttm/
 `Running migrations:`
   `Applying atleta.0001_initial... OK`
 
-O comando migrate é o responsável em efetivar as alterações geradas pelo makemigrations. Ele utiliza os esquemas da pasta starttm/atleta/migrations para então aplicar as modificações no banco starttm/db.sqlite3.
+O comando migrate é o responsável em efetivar as alterações geradas pelo makemigrations. Ele utiliza os esquemas da pasta startTm/atleta/migrations para então aplicar as modificações no banco startTm/db.sqlite3.
 
 Prontinho! Temos o banco de dados criado, porém vazio! Precisamos persistir alguns atleta para que possamos buscá-los em nossa função de view exibir, declarada em starttm/atleta/views.py, no lugar de retornarmos atleta fixos. Para isso, utilizaremos o shell do Django, já que ainda não temos uma tela de cadastro pronta.
 
@@ -162,7 +162,7 @@ Será que alterou? Nada mais justo do que buscar novamente por esta pessoa:
 `'John Alterado'`
 
 
-` starttm/atleta/views.py `
+` startTm/atleta/views.py `
 
  `código anterior omitido`
 
@@ -171,7 +171,7 @@ Será que alterou? Nada mais justo do que buscar novamente por esta pessoa:
     `return render(request, 'atleta.html', { "pessoa" : pessoa})`
 `Por fim, vamos pedir diretamente ao nosso modelo que busque o pessoa com o pessoa_id que estamos recebendo via requisição:`
 
- `starttm/atleta/views.py `
+ `startTm/atleta/views.py `
 
  `código anterior omitido`
 
