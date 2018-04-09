@@ -4,6 +4,12 @@ Criar, Atualizar, listar e Deletar...
 
 Acesse: https://pt.slideshare.net/mcantelon/basic-crud-in-django
 
+# Tutorial de formulários
+
+seria tão legal se o django criasse nossos formularios, assim, não perderíamos tempo com html e css..
+Sim! o django faz isso!
+
+Acesse: https://django-portuguese.readthedocs.io/en/1.0/topics/forms/modelforms.html
 
 # Tutorial de autenticação
 
