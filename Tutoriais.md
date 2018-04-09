@@ -12,3 +12,9 @@ O cadastro e autenticação de usuários é uma daquelas funcionalidades que a g
 Acesse: https://blog.luisfred.com.br/como-autenticar-usuarios-no-django-framework/
 
 mais em: https://django-portuguese.readthedocs.io/en/1.0/topics/auth.html
+
+# Envio de Email
+
+atualmente é comum aplicações web enviarem emails para usuários, sejam emails de atualização informando operações feitas no sistema ou de ate mesmo de conversação entre os próprios usuários ou com o suporte do sistema.
+
+Acesse: https://django-portuguese.readthedocs.io/en/1.0/topics/email.html
