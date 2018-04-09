@@ -22,6 +22,12 @@ Por exemplo, o DJango foi usado no kusports.com para gerar relatórios personali
 Acesse: https://docs.djangoproject.com/pt-br/1.10/howto/outputting-pdf/
 
 
+## Querys e equivalências SQL
+
+Datamodels e exemplos. Estudar isso bastante, mas sempre que precisar, não custa nada dar uma olhadinha...
+
+Acesse: https://docs.djangoproject.com/en/1.7/topics/db/queries/
+
 ## Outros
 
 em breve...
