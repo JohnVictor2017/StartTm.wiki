@@ -1,0 +1,1 @@
+para saber mais acesse: https://django-portuguese.readthedocs.io/en/1.0/intro/tutorial02.html
