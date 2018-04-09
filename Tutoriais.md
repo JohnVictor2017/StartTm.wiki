@@ -10,4 +10,5 @@ Acesse: https://pt.slideshare.net/mcantelon/basic-crud-in-django
 O cadastro e autenticação de usuários é uma daquelas funcionalidades que a gente costuma encontrar em praticamente todos os web frameworks de médio e grande porte. No Django, esta feature não só existe como também é uma das mais fáceis de utilizar.
 
 Acesse: https://blog.luisfred.com.br/como-autenticar-usuarios-no-django-framework/
+
 mais em: https://django-portuguese.readthedocs.io/en/1.0/topics/auth.html
