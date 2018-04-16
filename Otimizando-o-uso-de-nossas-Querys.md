@@ -7,3 +7,6 @@ Um estudo mais aprofundado nos permite entender melhor a utilização das querys
 acesse: http://pythonclub.com.br/django-introducao-queries.html
 
 Nesse link, podemos entender melhor do que se trata a otmização das nossas consultas no banco de daos, e sim, fazem a diferença para a nossa aplicação!
+
+## Conheça mais:
+           acesse: https://docs.djangoproject.com/en/dev/ref/models/querysets/#values-list
