@@ -2,17 +2,17 @@
 
 Nosso primeiro passo será preparar nosso ambiente de desenvolvimento, isto é, a instalação do Python e Django. Os passos que precisamos adotar podem variar de plataforma para plataforma. Por isso veremos cada uma delas antes.
 
-Utilizaremos a versão 2.x do Python, apesar do Django também aceitar a versão 3.x (mas não ultrapasse a versão 3.3). Dependendo da sua plataforma, alguns cuidados precisam ser tomados:
+Vamos utilizar a versão 3.x do Python. No Ubuntu 14.04 o Python 3.4 já vem instalado nativamente. Ou  você pode fazer o download. Recomenda-se a versão 3.5. Dependendo da sua plataforma, alguns cuidados precisam ser tomados:
 
 ## Instalação no Windows
 
-É muito importante utilizar a versão 2.7.9 do Python ou superior da versão da versão 2.X. Essas versões já vêm com o instalador de pacotes do Python (pip) instalado por padrão. Para instalar o Python no Windows siga um dos links abaixo:
+É muito importante utilizar a versão 3.6 do Python ou superior a ela. Essas versões já vêm com o instalador de pacotes do Python (pip) instalado por padrão. Para instalar o Python no Windows siga um dos links abaixo:
 
     Windows 32bits
 
     Windows 64bits
 
-Durante o assistente de instalação do Python, pode deixar marcada a opção Install for all Users e confirmar a pasta padrão C:\Python27\. No entanto, não deixe de marcar a opção Add python.exe to Path, selecionando Will be installed on local hard drive:
+Durante o assistente de instalação do Python, pode deixar marcada a opção Install for all Users e confirmar a pasta padrão C:\Python36\. No entanto, não deixe de marcar a opção Add python.exe to Path, selecionando Will be installed on local hard drive:
 
 ## **Instalação do Python no Windows**
 
