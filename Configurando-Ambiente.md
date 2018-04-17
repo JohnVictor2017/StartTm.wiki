@@ -29,6 +29,6 @@ Quase todas as distribuições Linux vêm com o Python instalado por padrão, po
 
 Para instalar o Django usaremos o pip. O pip é a ferramenta de instalação de pacotes do Python. Com ele, podemos baixar diretamente da web pacotes com as mais diversas funcionalidades, através da sintaxe pip install nome_do_pacote==versao. Em nosso caso, estamos interessados no Django. Para instalar o Django na versão 1.7.4 digite no terminal:
 
-`pip install django==1.7.4`
+`pip install django`
 
 > ATENÇÃO: dependendo da sua máquina pode ser necessário permissão de administrador. Se você usa Windows, caso o comando django-admin.py não funcione, você pode usar o executável exclusivo dessa plataforma. Basta trocar de django-admin.py para django-admin
